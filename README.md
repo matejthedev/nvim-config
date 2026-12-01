@@ -1,9 +1,22 @@
-**This repo is supposed to be used as config by NvChad users!**
+# nvim-config
 
-- The main nvchad repo (NvChad/NvChad) is used as a plugin by this repo.
-- So you just import its modules , like `require "nvchad.options" , require "nvchad.mappings"`
-- So you can delete the .git from this repo ( when you clone it locally ) or fork it :)
+My [NvChad](https://github.com/NvChad/NvChad) (v2.5) setup, based on the NvChad starter.
+Runs in Ghostty, with herdr. Needs Neovim 0.11+ (uses `vim.lsp.config`).
 
-# Credits
+## New machine
 
-1) Lazyvim starter https://github.com/LazyVim/starter as nvchad's starter was inspired by Lazyvim's . It made a lot of things easier!
+```sh
+git clone git@github.com:matejthedev/nvim-config.git ~/.config/nvim
+~/.config/nvim/bootstrap.sh
+```
+
+The script installs brew packages, Go tools (`goimports`, `gopls`, `staticcheck`),
+Ghostty + Nerd Font, copies `extras/ghostty/config` and `extras/herdr/config.toml`
+into place, then syncs plugins and installs Mason tools.
+
+## Notes
+- Format on save via conform (`stylua` for Lua, `goimports` for Go).
+- gopls runs with `staticcheck` and extra analyses.
+- Plugin versions are pinned in `lazy-lock.json`.
+
+Credits: NvChad starter, LazyVim starter.

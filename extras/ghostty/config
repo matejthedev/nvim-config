@@ -1,0 +1,30 @@
+# ~~~ Ghostty config ~~~
+
+# --- Theme & colors ---
+theme = "Catppuccin Mocha"
+
+# --- Transparency & blur (the "cool" look) ---
+background-opacity = 0.85
+background-blur-radius = 20
+
+# --- Font ---
+font-family = "JetBrainsMonoNL Nerd Font Mono"
+font-size = 14
+font-thicken = true
+
+# --- Window look ---
+window-padding-x = 14
+window-padding-y = 14
+window-padding-balance = true
+macos-titlebar-style = transparent
+window-theme = dark
+
+# --- Cursor ---
+cursor-style = block
+cursor-style-blink = true
+shell-integration-features = cursor,sudo,title
+
+# --- Misc niceties ---
+mouse-hide-while-typing = true
+copy-on-select = clipboard
+window-save-state = always
